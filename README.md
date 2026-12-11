@@ -17,6 +17,7 @@ Under the hood, it hardcodes battle-tested **hybrid** post-quantum + classical d
 ## Table of Contents
 
 - [Why `pqsodium`?](#why-pqsodium)
+- [Installation (GitHub Releases)](#installation-github-releases)
 - [Architecture](#architecture)
 - [Cryptographic Specification (Suite v1)](#cryptographic-specification-suite-v1)
 - [Versioned Envelope & Crypto-Agility](#versioned-envelope--crypto-agility)
@@ -44,6 +45,40 @@ Under the hood, it hardcodes battle-tested **hybrid** post-quantum + classical d
 | Header tampering / version-downgrade attacks | Full 15-byte envelope header is authenticated as **AES-256-GCM AAD**. |
 | Painful algorithm migrations & key rotation | Versioned `PQSD` header + `Key ID` routing + `KeyRing` multi-key decryption. |
 | Divergent crypto implementations per language | **One Rust core** compiled to native extensions (`PyO3`, `napi-rs`, `Rustler`, `C-ABI`). |
+
+---
+
+## Installation (GitHub Releases)
+
+You can install directly from the [`v0.1.0` GitHub Release](https://github.com/Gifted87/pqsodium/releases/tag/v0.1.0):
+
+### Python (`pip`)
+- **Windows (Python 3.14, prebuilt wheel)**:
+  ```bash
+  pip install https://github.com/Gifted87/pqsodium/releases/download/v0.1.0/pqsodium-0.1.0-cp314-cp314-win_amd64.whl
+  ```
+- **Other OS / Python versions (source build, requires Rust)**:
+  ```bash
+  pip install https://github.com/Gifted87/pqsodium/releases/download/v0.1.0/pqsodium-0.1.0.tar.gz
+  ```
+
+### Node.js / TypeScript (`npm`)
+```bash
+npm install https://github.com/Gifted87/pqsodium/releases/download/v0.1.0/pqsodium-sdk-0.1.0.tgz
+```
+
+### C / C++ (FFI)
+Download [`pqsodium-ffi-windows-x86_64.zip`](https://github.com/Gifted87/pqsodium/releases/download/v0.1.0/pqsodium-ffi-windows-x86_64.zip), extract `pqsodium_ffi.dll` and `pqsodium.h`, and link against `pqsodium_ffi.dll`.
+
+### Elixir
+Download [`pqsodium-elixir-0.1.0.zip`](https://github.com/Gifted87/pqsodium/releases/download/v0.1.0/pqsodium-elixir-0.1.0.zip) or add the `bindings/elixir` path/git dependency to `mix.exs`.
+
+### Rust
+Add `pqsodium-core` via Git in `Cargo.toml`:
+```toml
+[dependencies]
+pqsodium-core = { git = "https://github.com/Gifted87/pqsodium.git", tag = "v0.1.0" }
+```
 
 ---
 
