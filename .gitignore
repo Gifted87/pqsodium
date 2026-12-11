@@ -1,0 +1,29 @@
+# Rust / Cargo
+/target
+**/target
+Cargo.lock
+
+# Python
+bindings/python/.venv
+bindings/python/**/__pycache__
+bindings/python/.pytest_cache
+bindings/python/*.egg-info
+bindings/python/dist
+.pytest_cache
+__pycache__/
+*.pyc
+*.pyd
+
+# Node.js
+bindings/node/node_modules
+bindings/node/*.node
+bindings/node/index.js
+bindings/node/index.d.ts
+
+# Elixir
+bindings/elixir/_build
+bindings/elixir/deps
+
+# OS / Editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/pqsodium-core",
+    "crates/pqsodium-ffi",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+zeroize = { version = "1.8", features = ["derive"] }
+subtle = "2.6"
+sha2 = "0.10"
+hkdf = "0.12"
+aes-gcm = "0.10"
+rand_core = "0.6"
+rand = "0.8"
+x25519-dalek = { version = "2.0", features = ["static_secrets", "zeroize"] }
+ed25519-dalek = { version = "2.1", features = ["rand_core", "zeroize"] }
+ml-kem = "0.2"
+ml-dsa = "0.0.4"
+thiserror = "2.0"

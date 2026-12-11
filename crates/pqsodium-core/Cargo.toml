@@ -1,0 +1,20 @@
+[package]
+name = "pqsodium-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Opinionated, zero-footgun Post-Quantum Cryptography core (X25519 + ML-KEM-768 + AES-256-GCM, Ed25519 + ML-DSA-65)"
+
+[dependencies]
+zeroize.workspace = true
+subtle.workspace = true
+sha2.workspace = true
+hkdf.workspace = true
+aes-gcm.workspace = true
+rand_core.workspace = true
+rand.workspace = true
+x25519-dalek.workspace = true
+ed25519-dalek.workspace = true
+ml-kem.workspace = true
+ml-dsa.workspace = true
+thiserror.workspace = true
